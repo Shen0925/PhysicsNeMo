@@ -1,0 +1,40 @@
+{
+  "steps": 10000,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "device": "NVIDIA GeForce RTX 5060",
+  "python": "3.12.16",
+  "torch": "2.14.1+cu130",
+  "nemo": "2.3.0",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "nu": 0.01,
+  "D": 0.002,
+  "h": 0.001,
+  "layers": [
+    2,
+    128,
+    128,
+    128,
+    128,
+    4
+  ],
+  "activation": "SiLU",
+  "batch": 512,
+  "bc_weight": 10,
+  "scale": [
+    1.0,
+    1.0,
+    0.07999999821186066,
+    0.17000000178813934
+  ],
+  "lr_start": 0.001,
+  "lr_factor": 0.1,
+  "optimizer": "Adam",
+  "test_points": 3969,
+  "boundary_test_points": 256,
+  "smoke": false
+}
