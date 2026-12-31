@@ -1,0 +1,5 @@
+archive/** -text
+source/*.csv -text
+*.pt -text
+*.npz -text
+*.png -text

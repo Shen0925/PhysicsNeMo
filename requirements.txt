@@ -1,0 +1,4 @@
+# Offline verification, region statistics and the eight paper figures only.
+# For training see env/exp12.txt, env/exp3.txt and README.md.
+numpy>=2.0,<3
+pillow>=10
