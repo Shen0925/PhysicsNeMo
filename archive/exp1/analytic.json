@@ -1,0 +1,8 @@
+{
+  "interior": 1521,
+  "boundary": 160,
+  "nu": 0.010000000000848766,
+  "D": 0.001999999996067104,
+  "max_abs_exact_residual": 6.505213034913027e-19,
+  "max_abs_boundary_residual": 6.790124018607457e-12
+}
