@@ -1,0 +1,4 @@
+weight,steps,seed,sampled_steps,max_D_difference,max_nu_difference,max_AD_difference,gradient_isolation
+0.1,500,11,8,0.0,0.0,1.8189894035458565e-12,pass
+1.0,500,11,8,0.0,0.0,9.31322500022369e-10,pass
+10.0,500,11,8,2.2351741804649272e-08,0.0,4.656612899098245e-09,pass
