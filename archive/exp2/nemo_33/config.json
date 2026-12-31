@@ -1,0 +1,24 @@
+{
+  "kind": "nemo",
+  "seed": 33,
+  "weights": [
+    1.0,
+    0.1,
+    10.0
+  ],
+  "steps": 50000,
+  "batch": 1024,
+  "init": 0.1,
+  "lr": 0.001,
+  "decay": 0.95,
+  "decay_steps": 500,
+  "layers": 6,
+  "width": 512,
+  "activation": "silu",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.4.4",
+  "sha256": "382dc0f3869e506535fe72b61d4b4834fc790d53985fdb54a65642117a2163c7",
+  "graph": true,
+  "precision": "highest"
+}
